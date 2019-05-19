@@ -1,3 +1,4 @@
+![release-buddy](main/frontend/static/img/android-chrome-512x512.png)
 
 # Introduction & Motivation
 
