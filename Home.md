@@ -7,4 +7,5 @@
 [3. List of Requirements](https://github.com/TalatCikikci/release-buddy/wiki/3.-List-of-Requirements)  
 [4. System Design](https://github.com/TalatCikikci/release-buddy/wiki/4.-System-Design)  
 &nbsp;&nbsp;[4.1. Use Case Diagram](https://github.com/TalatCikikci/release-buddy/wiki/4.1.-Use-Case-Diagram)  
-&nbsp;&nbsp;[4.2. Use Case Scenarios](https://github.com/TalatCikikci/release-buddy/wiki/4.2.-Use-Case-Scenarios)
+&nbsp;&nbsp;[4.2. Use Case Scenarios](https://github.com/TalatCikikci/release-buddy/wiki/4.2.-Use-Case-Scenarios)  
+[5. References](https://github.com/TalatCikikci/release-buddy/wiki/5.-References)  
