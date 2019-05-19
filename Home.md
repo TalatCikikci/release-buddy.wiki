@@ -3,3 +3,4 @@
 # Table Of Contents  
 
 [1. Introduction & Motivation](https://github.com/TalatCikikci/release-buddy/wiki/1.-Introduction-&-Motivation)  
+[2. Description of the Software](https://github.com/TalatCikikci/release-buddy/wiki/2.-Description-of-the-Software)
