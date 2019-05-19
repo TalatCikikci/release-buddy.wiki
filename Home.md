@@ -1,4 +1,4 @@
-![release-buddy](main/frontend/static/img/android-chrome-512x512.png)
+![release-buddy](https://github.com/TalatCikikci/release-buddy/wiki/img/logo/android-chrome-512x512.png)
 
 # Introduction & Motivation
 
