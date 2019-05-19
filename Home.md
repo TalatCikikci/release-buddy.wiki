@@ -6,4 +6,4 @@
 [2. Description of the Software](https://github.com/TalatCikikci/release-buddy/wiki/2.-Description-of-the-Software)  
 [3. List of Requirements](https://github.com/TalatCikikci/release-buddy/wiki/3.-List-of-Requirements)  
 [4. System Design](https://github.com/TalatCikikci/release-buddy/wiki/4.-System-Design)  
-
+[4.1. Use Case Diagram](https://github.com/TalatCikikci/release-buddy/wiki/4.1.-Use-Case-Diagram)  
